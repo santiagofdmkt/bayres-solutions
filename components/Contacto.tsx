@@ -122,10 +122,11 @@ export default function Contacto() {
                 <motion.a
                   key={d.etiqueta}
                   variants={fila}
+                  whileHover={reducido ? undefined : { x: 4, transition: { duration: 0.25 } }}
                   href={d.href}
                   target={d.href.startsWith("http") ? "_blank" : undefined}
                   rel={d.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                  className="group flex items-center gap-4 rounded-lg border border-white/10 bg-white/[0.04] px-4 py-3 hover:bg-verde-oscuro hover:border-verde-medio hover:translate-x-1 transition-all duration-300"
+                  className="group flex items-center gap-4 rounded-lg border border-white/10 bg-white/[0.04] px-4 py-3 hover:bg-verde-oscuro hover:border-verde-medio transition-colors duration-300"
                 >
                   <div className="w-10 h-10 rounded-md bg-verde-oscuro group-hover:bg-verde-claro flex items-center justify-center flex-shrink-0 text-white group-hover:text-negro transition-colors">
                     <d.Icono size={18} />
