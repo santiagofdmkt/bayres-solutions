@@ -87,6 +87,7 @@ export default function Hero() {
         telefono: campo("telefono"),
         barrio: campo("barrio"),
         problema: campo("problema"),
+        web: campo("web"),
       },
       "hero"
     );
@@ -202,6 +203,14 @@ export default function Hero() {
           </p>
 
           <form onSubmit={enviarConsulta} className="flex flex-col gap-3">
+            <input
+              type="text"
+              name="web"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              className="absolute left-[-9999px] h-0 w-0 opacity-0"
+            />
             <div className="grid grid-cols-2 gap-2">
               <input
                 type="text"

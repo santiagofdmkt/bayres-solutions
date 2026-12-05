@@ -1,5 +1,6 @@
 // Manda el lead a /api/lead y espera la respuesta.
-// Devuelve true si el servidor lo recibió (aunque falle el mail, el lead queda en Supabase).
+// Devuelve true solo si el aviso por mail salió: es el único canal que el dueño mira.
+// Si el mail falla devuelve false y el formulario muestra el botón de WhatsApp.
 
 export type DatosLead = {
   nombre: string;
@@ -8,6 +9,7 @@ export type DatosLead = {
   telefono: string;
   barrio: string;
   problema: string;
+  web?: string; // honeypot: campo oculto, una persona lo deja vacío
 };
 
 export async function registrarLead(
@@ -22,7 +24,7 @@ export async function registrarLead(
     });
     if (!res.ok) return false;
     const json = await res.json();
-    return Boolean(json.ok && json.guardado);
+    return Boolean(json.ok && json.mail);
   } catch {
     return false;
   }
