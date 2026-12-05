@@ -86,7 +86,8 @@ export default function Servicios() {
             <motion.article
               key={s.nombre}
               variants={tarjeta}
-              className="group flex flex-col bg-white border border-gray-100 rounded-lg overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+              whileHover={reducido ? undefined : { y: -4, transition: { duration: 0.25 } }}
+              className="group flex flex-col bg-white border border-gray-100 rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300"
             >
               {/* Panel verde con el ícono sobre un círculo blanco */}
               <div className={`${s.bg} relative h-44 flex items-center justify-center overflow-hidden`}>
