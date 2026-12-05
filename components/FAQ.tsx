@@ -128,7 +128,7 @@ export default function FAQ() {
                 <motion.div
                   key={faq.q}
                   variants={fila}
-                  className={`rounded-lg border transition-all duration-300 ${
+                  className={`rounded-lg border transition-[border-color,background-color,box-shadow] duration-300 ${
                     activo
                       ? "border-verde-medio bg-verde-claro/5 shadow-md shadow-verde-medio/10"
                       : "border-gray-200 bg-white hover:border-verde-medio/50 hover:shadow-sm"

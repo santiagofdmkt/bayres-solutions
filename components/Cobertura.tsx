@@ -103,7 +103,8 @@ export default function Cobertura() {
                 <motion.div
                   key={z.nombre}
                   variants={fila}
-                  className="group flex items-center gap-4 bg-white rounded-md px-4 py-3 border border-gray-100 border-l-4 border-l-verde-medio shadow-sm hover:shadow-lg hover:border-l-verde-claro hover:translate-x-2 hover:bg-verde-claro/5 transition-all duration-300 cursor-default"
+                  whileHover={reducido ? undefined : { x: 8, transition: { duration: 0.25 } }}
+                  className="group flex items-center gap-4 bg-white rounded-md px-4 py-3 border border-gray-100 border-l-4 border-l-verde-medio shadow-sm hover:shadow-lg hover:border-l-verde-claro hover:bg-verde-claro/5 transition-[border-color,background-color,box-shadow] duration-300 cursor-default"
                 >
                   <div className="w-2.5 h-2.5 rounded-full bg-verde-medio flex-shrink-0 transition-transform duration-300 group-hover:scale-150 group-hover:bg-verde-claro" />
                   <div>
